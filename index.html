@@ -604,6 +604,9 @@
   .workshop .big{background:linear-gradient(100deg,var(--fg) 0%,var(--pt) 40%,var(--fg) 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
   .workshop .sub{color:var(--mute)}
   .visit::before{background:color-mix(in srgb,var(--bg) 62%,transparent)}
+  .visit .addr{margin-top:22px;font-size:14px;letter-spacing:.06em;color:color-mix(in srgb,var(--fg) 70%,transparent)}
+  .visit .h-l{font-size:clamp(28px,4.4vw,56px)}
+  @media (max-width:520px){ .visit .h-l .nw,.visit .sub .nw{white-space:normal} .visit .h-l{font-size:26px} }
 
   /* ---------- contact / footer ---------- */
   .contact{background:var(--bg)}
@@ -746,7 +749,7 @@
 
     <div class="s-intro" id="sIntro">
       <span class="eyebrow">THE STORE</span>
-      <h2 class="h-l">살아있는 자연과<br>오래된 시간을 함께.</h2>
+      <h2 class="h-l">자연을 가까이,<br>생명과 오래도록.</h2>
       <p>파충류 · 양서류 · 앵무새 · 광물 · 화석 · 빈티지</p>
     </div>
 
@@ -779,7 +782,7 @@
 <section class="words-scene" id="about">
   <div class="sticky">
     <div class="wrap">
-      <p class="words" id="words">[15년의 브리딩, | 20년의 앵무새.] / 오래 지켜본 눈으로 고릅니다.</p>
+      <p class="words" id="words">앵무새와 함께한 [20년] / 브리딩으로 쌓아온 [15년의 안목]</p>
     </div>
   </div>
 </section>
@@ -789,7 +792,7 @@
   <div class="sticky">
     <div class="head">
       <span class="eyebrow">Our Collection</span>
-      <h2 class="h-l">세 가지 세계를 한 곳에서.</h2>
+      <h2 class="h-l">저마다 다른 매력을 지닌<br>세 가지 자연을 만나다.</h2>
     </div>
     <div class="track" id="track">
       <!-- 01 -->
@@ -858,8 +861,9 @@
   <div class="bg" id="visitBg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Agalychnis_callidryas.jpg/1920px-Agalychnis_callidryas.jpg" alt=""></div>
   <div class="wrap">
     <span class="eyebrow rv" style="color:var(--accent-2);font-size:13px;letter-spacing:.32em;font-weight:400">VISIT THE STORE</span>
-    <h2 class="h-l rv d1">화면 너머의 생명을,<br>가장 가까이에서.</h2>
-    <p class="sub rv d2"><span class="nw">서울 강동구 상암로 119-1, B1층 —</span> <span class="nw">직접 눈을 맞춰보세요.</span></p>
+    <h2 class="h-l rv d1"><span class="nw">사진으로는 다 담을 수 없는</span><br><span class="nw">생명의 매력을 직접 만나보세요.</span></h2>
+    <p class="sub rv d2"><span class="nw">눈을 맞추고, 움직임을 살피며</span><br><span class="nw">나와 함께할 특별한 인연을 찾아보세요.</span></p>
+    <p class="addr rv d2">서울 강동구 상암로 119-1, 지하 1층</p>
     <div class="btns rv d2" style="justify-content:center">
       <a href="#contact" class="pill fill">오시는 길</a>
       <a href="mailto:dreamddal@naver.com" class="pill line">이메일 문의</a>
